@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="UT3.3 - Banco de física"
+run/main_scene="res://banco.tscn"
+config/features=PackedStringArray("4.0", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1020
+window/size/viewport_height=570
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.055, 0.085, 0.125, 1)
