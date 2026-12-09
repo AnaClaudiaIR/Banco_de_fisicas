@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var impulso_caja: float = 240.0
+@export var impulso_caja: float = 530.0 #240
 @export var impulso_pendulo: float = 240.0
 
 @onready var caja_reposo: RigidBody2D = $CajaReposo
